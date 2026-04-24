@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>8-Week SQL Learning Tracker</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .progress-checkbox:checked + span {
+            text-decoration: line-through;
+            color: #9ca3af;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 font-sans text-slate-900">
+
+    <header class="bg-slate-900 text-white py-12 shadow-xl mb-10">
+        <div class="container mx-auto px-6">
+            <h1 class="text-4xl font-extrabold mb-3">8-Week SQL & MySQL Mastery</h1>
+            <p class="text-slate-400 text-lg">"Tables first. Queries second."</p>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 pb-20">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+            <section class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                <h2 class="text-xl font-bold border-b pb-2 mb-4 text-indigo-600">Week 1: Understanding Databases</h2>
+                <p class="text-sm font-medium mb-4 italic">"A relational database is like Excel sheets that can talk to each other safely and efficiently." </p>
+                <div class="space-y-2 mb-6">
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 1: What is a database (Tables/Rows/Cols) </span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 2: What is an RDBMS (MySQL/Postgres) </span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 3: Primary Keys </span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 4: Foreign Keys </span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 5: Data types (INT, VARCHAR, etc) </span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 6: Database vs Spreadsheet </span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 7: Review Day </span></label>
+                </div>
+                <div class="bg-amber-50 p-3 rounded-lg text-sm">
+                    <strong>Mindset Drill:</strong> Look at any website and ask: "What tables must exist behind this page?"
+                </div>
+            </section>
+
+            <section class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                <h2 class="text-xl font-bold border-b pb-2 mb-4 text-indigo-600">Week 2: Seeing Relationships</h2>
+                <p class="text-sm font-medium mb-4 italic">"Every database problem is about relationships between tables."</p>
+                <div class="space-y-2 mb-6">
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 1: Draw schema for User/Orders</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 2: Draw schema for Teacher/Students</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 3: Many-to-many (Users/Roles)</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 4: Blog system design</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 5: Ecommerce design</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 6: Sketch YouTube schema</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 7: Review relationships</span></label>
+                </div>
+                <div class="bg-amber-50 p-3 rounded-lg text-sm">
+                    <strong>Mindset Drill:</strong> Practice saying: "A user HAS MANY posts. A post BELONGS TO a user."
+                </div>
+            </section>
+
+            <section class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                <h2 class="text-xl font-bold border-b pb-2 mb-4 text-indigo-600">Week 3: SQL Thinking (No Code)</h2>
+                <p class="text-sm font-medium mb-4 italic">"SQL is just asking precise questions about data."</p>
+                <div class="space-y-2 mb-6">
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 1: Translate questions to logic</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 2: Practice relationships mentally</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 3: Identify tables needed</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 4: Identify filters</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 5: Identify results needed</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 6: Combine logic</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 7: Review</span></label>
+                </div>
+                <div class="bg-amber-50 p-3 rounded-lg text-sm">
+                    <strong>Mindset Drill:</strong> Whenever you see a feature, ask: What table? What relationship? What filter?
+                </div>
+            </section>
+
+            <section class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                <h2 class="text-xl font-bold border-b pb-2 mb-4 text-indigo-600">Week 4: First SQL Queries</h2>
+                <p class="text-sm font-medium mb-4 italic">"SQL queries retrieve data from tables."</p>
+                <div class="space-y-2 mb-6">
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 1: SELECT basics</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 2: WHERE filters</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 3: ORDER BY</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 4: LIMIT</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 5: DISTINCT</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 6: Combine filters</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 7: Practice queries</span></label>
+                </div>
+                <div class="bg-amber-50 p-3 rounded-lg text-sm">
+                    <strong>Mindset Drill:</strong> Ask: Which table? Which columns? Which filter?
+                </div>
+            </section>
+
+            <section class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                <h2 class="text-xl font-bold border-b pb-2 mb-4 text-indigo-600">Week 5: CRUD Operations</h2>
+                <p class="text-sm font-medium mb-4 italic">"CRUD maps directly to frontend actions."</p>
+                <div class="space-y-2 mb-6">
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 1: INSERT</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 2: UPDATE</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 3: DELETE</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 4: Constraints</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 5: Transactions</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 6: CRUD exercises</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 7: Review</span></label>
+                </div>
+                <div class="bg-amber-50 p-3 rounded-lg text-sm">
+                    <strong>Mindset Drill:</strong> Map UI to SQL: Signup = INSERT; Profile = SELECT; Edit = UPDATE.
+                </div>
+            </section>
+
+            <section class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                <h2 class="text-xl font-bold border-b pb-2 mb-4 text-indigo-600">Week 6: JOINS</h2>
+                <p class="text-sm font-medium mb-4 italic">"JOIN combines data from multiple tables."</p>
+                <div class="space-y-2 mb-6">
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 1: INNER JOIN</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 2: LEFT JOIN</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 3: Multiple joins</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 4: Aggregations</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 5: GROUP BY</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 6: Real queries</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 7: Review</span></label>
+                </div>
+                <div class="bg-amber-50 p-3 rounded-lg text-sm">
+                    <strong>Mindset Drill:</strong> Ask: Which table has the foreign key? That table joins outward.
+                </div>
+            </section>
+
+            <section class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                <h2 class="text-xl font-bold border-b pb-2 mb-4 text-indigo-600">Week 7: MySQL Environment</h2>
+                <p class="text-sm font-medium mb-4 italic">"Run a real database locally."</p>
+                <div class="space-y-2 mb-6">
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 1: Install MySQL</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 2: Create database</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 3: Create tables</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 4: Insert data</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 5: Query data</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 6: Relationships</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 7: Build mini blog db</span></label>
+                </div>
+                <div class="bg-amber-50 p-3 rounded-lg text-sm">
+                    <strong>Mindset Drill:</strong> Look at your schema and imagine: "If this had 1 million rows, would it still work?"
+                </div>
+            </section>
+
+            <section class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                <h2 class="text-xl font-bold border-b pb-2 mb-4 text-indigo-600">Week 8: Backend Integration</h2>
+                <p class="text-sm font-medium mb-4 italic">"Backend code sends SQL queries to the database."</p>
+                <div class="space-y-2 mb-6">
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 1: Connect backend to MySQL</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 2: Fetch data API</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 3: Insert data API</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 4: Update data API</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 5: Delete data API</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 6: Build simple REST API</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="progress-checkbox h-5 w-5 rounded text-indigo-600"><span>Day 7: Full CRUD project</span></label>
+                </div>
+                <div class="bg-amber-50 p-3 rounded-lg text-sm">
+                    <strong>Mindset Drill:</strong> Every API you build should answer: What data do I need? Which table? Which relationship?
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="text-center py-10 text-slate-500 text-sm">
+        "One small observation: The ones who move fastest draw schemas constantly."
+    </footer>
+
+</body>
+</html>
